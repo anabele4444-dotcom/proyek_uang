@@ -1,5 +1,9 @@
 # Catatan Keuangan (Cashflow)
-
+oleh
+* Antonia Annabel Ferisca Putri | 255314046
+* Maria Chelsea Bebo | 255314051
+* Widya Sekar Ayu Ningrum | 255314062
+* Amelia Melandia Funan Atok | 255314151
 Aplikasi web berbasis **Laravel** untuk mencatat dan memantau arus kas (*cashflow*) serta transaksi keuangan dengan rapi.
 
 ## Tujuan Proyek
